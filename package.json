@@ -1,6 +1,6 @@
 {
   "name": "retoagente",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Retos guiados con corrección automática para aprender a pedirle cosas a Claude Code, Codex u OpenCode. En español.",
   "type": "module",
   "bin": {
