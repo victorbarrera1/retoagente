@@ -1,0 +1,14 @@
+{
+  "titulo": "Tu primera página",
+  "nivel": "muy fácil",
+  "minutos": 10,
+  "objetivo": "Una página web en un archivo llamado index.html, con tu nombre como título grande (h1) y un botón que cambie el color de fondo de la página al hacer clic.",
+  "aprendes": "A decir el nombre exacto del archivo y qué debe pasar cuando alguien usa lo que construiste.",
+  "pedidoVago": "hazme una página bonita con mi nombre",
+  "pistas": [
+    "Dile el nombre exacto del archivo: index.html. Si no, puede crear otro nombre o una carpeta entera.",
+    "Di qué debe pasar al hacer clic: \"al hacer clic en el botón, cambia el color de fondo de la página\".",
+    "Un pedido directo: \"Crea index.html en esta carpeta, un solo archivo sin librerías. Un título h1 con mi nombre, Vale, y un botón 'Cambiar color' que al hacer clic cambie el color de fondo de la página. Está listo cuando abro index.html, hago clic y el fondo cambia.\""
+  ],
+  "leccion": "El agente hizo exactamente lo que pediste porque dijiste el archivo, el contenido y qué pasa al hacer clic. Esa es la base de todo pedido directo."
+}
