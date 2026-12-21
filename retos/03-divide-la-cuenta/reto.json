@@ -1,0 +1,14 @@
+{
+  "titulo": "Divide la cuenta",
+  "nivel": "fácil",
+  "minutos": 15,
+  "objetivo": "Un archivo propina.js con dos funciones exportadas. calcularPropina(total, porcentaje) devuelve la propina redondeada al peso más cercano; si no dices porcentaje, usa 10. dividirCuenta(total, personas, porcentaje) devuelve cuánto paga cada persona con la propina incluida, redondeado hacia arriba; si personas es menor que 1, lanza un error.",
+  "aprendes": "A dar ejemplos de entrada y salida. Un ejemplo vale más que un párrafo de explicación.",
+  "pedidoVago": "hazme una calculadora de propinas",
+  "pistas": [
+    "Escribe los nombres exactos: archivo propina.js, funciones calcularPropina y dividirCuenta, y que se exporten con export.",
+    "Da ejemplos: calcularPropina(25000) da 2500; calcularPropina(19990, 15) da 2999; dividirCuenta(10000, 3) da 3667.",
+    "Di qué pasa en el caso raro: dividirCuenta(1000, 0) debe lanzar un error, no devolver Infinity."
+  ],
+  "leccion": "Con ejemplos exactos el agente no tiene que adivinar cómo redondear ni qué hacer con 0 personas. Es la forma más rápida de ser directo."
+}
