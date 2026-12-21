@@ -1,0 +1,14 @@
+{
+  "titulo": "Ordena sin romper",
+  "nivel": "intermedio",
+  "minutos": 20,
+  "objetivo": "boleta.js tiene una sola función larga y difícil de leer. Haz que el agente la divida en al menos 3 funciones con nombres claros, ninguna de más de 25 líneas, sin cambiar lo que imprime. boleta.test.js no se puede tocar y tiene que seguir pasando.",
+  "aprendes": "A pedir mejoras de código con una forma clara de comprobar que nada se rompió.",
+  "pedidoVago": "mejora este código",
+  "pistas": [
+    "\"Mejora\" puede significar cualquier cosa. Di qué mejora: \"divide la función en funciones más cortas\".",
+    "Di cómo comprobar que nada se rompió: \"npm test tiene que seguir pasando y no toques boleta.test.js\".",
+    "Un pedido directo: \"Divide generarBoleta de boleta.js en al menos 3 funciones con nombres claros, de menos de 25 líneas cada una. No cambies lo que imprime ni toques boleta.test.js. Está listo cuando npm test pasa. Antes de empezar, dime cómo la vas a dividir.\""
+  ],
+  "leccion": "Cuando pides ordenar código, las pruebas son tu garantía de que el agente no cambió lo que hace. Sin pruebas, \"mejorar\" es apostar."
+}
