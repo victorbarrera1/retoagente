@@ -1,0 +1,36 @@
+{
+  "name": "retoagente",
+  "version": "0.0.0",
+  "description": "Retos guiados con corrección automática para aprender a pedirle cosas a Claude Code, Codex u OpenCode. En español.",
+  "type": "module",
+  "bin": {
+    "retoagente": "bin/retoagente.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "retos"
+  ],
+  "scripts": {
+    "test": "node --test test/cli.test.js test/funciones.test.js test/progreso.test.js test/retos.test.js",
+    "demo": "python3 scripts/demo_gif.py"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "retos",
+    "ejercicios",
+    "claude-code",
+    "codex",
+    "opencode",
+    "principiantes",
+    "espanol"
+  ],
+  "author": "Victor Barrera",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/victorbarrera1/retoagente.git"
+  }
+}
