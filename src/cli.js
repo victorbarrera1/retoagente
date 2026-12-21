@@ -4,7 +4,7 @@ import { leerProgreso, marcarCompletado } from './progreso.js';
 import { buscarReto, cargarVerificador, listarRetos } from './retos.js';
 import { c, escribir } from './terminal.js';
 
-export const VERSION = '0.0.0';
+export const VERSION = '0.1.0';
 
 const MARCA = '.reto';
 
