@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Vale</title></head>
+<body>
+  <h1>Vale</h1>
+  <button id="cambiar">Cambiar color</button>
+  <script>
+    document.getElementById('cambiar').addEventListener('click', () => {
+      document.body.style.background = `hsl(${Math.random() * 360}, 70%, 80%)`;
+    });
+  </script>
+</body>
+</html>
