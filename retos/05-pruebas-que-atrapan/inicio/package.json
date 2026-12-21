@@ -1,0 +1,7 @@
+{
+  "name": "rut",
+  "type": "module",
+  "scripts": {
+    "test": "node --test rut.test.js"
+  }
+}

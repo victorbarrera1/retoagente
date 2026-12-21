@@ -1,0 +1,14 @@
+{
+  "titulo": "Pruebas que atrapan errores",
+  "nivel": "intermedio",
+  "minutos": 20,
+  "objetivo": "rut.js valida un RUT chileno y funciona bien. Pídele al agente un archivo rut.test.js con pruebas (node:test) que pasen con este rut.js y que fallen si alguien lo rompe. El verificador va a romper rut.js de 4 formas distintas: tus pruebas tienen que atrapar las 4. No se puede cambiar rut.js.",
+  "aprendes": "A pedir pruebas que sirvan: con casos válidos, inválidos y raros, no solo el caso feliz.",
+  "pedidoVago": "hazle tests al rut",
+  "pistas": [
+    "Pide casos que deban dar false, no solo casos que den true. Una prueba que solo revisa lo bueno no atrapa nada.",
+    "Pide los casos raros: un RUT con dígito verificador K, uno con el dígito equivocado y uno escrito con puntos y guion (12.345.678-5).",
+    "Un pedido directo: \"Crea rut.test.js con node:test para esRutValido de rut.js, sin modificar rut.js. Incluye RUT válidos con y sin puntos, uno válido con K, uno con dígito verificador equivocado y textos que no son RUT. Corre node --test rut.test.js y dime si pasa.\""
+  ],
+  "leccion": "Una prueba vale por los errores que atrapa. Pedir casos inválidos y casos límite convierte \"tests\" en una red de seguridad de verdad."
+}
