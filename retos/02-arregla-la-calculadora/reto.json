@@ -1,0 +1,14 @@
+{
+  "titulo": "Arregla la calculadora",
+  "nivel": "fácil",
+  "minutos": 10,
+  "objetivo": "calculadora.js tiene errores: suma mal y saca mal el promedio. Haz que el agente los arregle sin tocar calculadora.test.js, el archivo de pruebas que dice cómo debe funcionar.",
+  "aprendes": "A pedir que el agente corra las pruebas, y a prohibirle que cambie las pruebas para que pasen.",
+  "pedidoVago": "la calculadora no funciona, arréglala",
+  "pistas": [
+    "Dile cómo saber si está arreglado: \"corre npm test; está listo cuando todas las pruebas pasan\".",
+    "Prohíbele el atajo: \"no modifiques calculadora.test.js\". Algunos agentes cambian la prueba en vez del código.",
+    "Un pedido directo: \"En calculadora.js, sumar y promedio dan resultados incorrectos. Corre npm test para ver qué falla y arregla solo calculadora.js. No modifiques calculadora.test.js. Está listo cuando npm test pasa completo. Explícame en una línea cuál era cada error.\""
+  ],
+  "leccion": "Las pruebas son la forma en que el agente sabe que terminó. Pedirle que las corra, y que no las toque, es la regla más útil que vas a aprender."
+}

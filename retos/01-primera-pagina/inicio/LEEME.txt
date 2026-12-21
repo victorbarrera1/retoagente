@@ -1,0 +1,2 @@
+Esta carpeta está vacía a propósito: aquí va a trabajar tu agente.
+Lee RETO.md para saber qué construir.

@@ -1,0 +1,7 @@
+{
+  "name": "calculadora",
+  "type": "module",
+  "scripts": {
+    "test": "node --test calculadora.test.js"
+  }
+}

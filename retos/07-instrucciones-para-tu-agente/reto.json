@@ -1,0 +1,14 @@
+{
+  "titulo": "Instrucciones para tu agente",
+  "nivel": "intermedio",
+  "minutos": 15,
+  "objetivo": "Esta carpeta es una agenda de citas ya hecha. Escribe, con ayuda del agente, un AGENTS.md (el archivo que leen Codex y OpenCode; Claude Code lee CLAUDE.md) que diga qué es el proyecto, cómo se prueba (npm test), cómo se ejecuta (npm start) y al menos dos cosas que el agente nunca debe hacer. Máximo 80 líneas.",
+  "aprendes": "A dejar por escrito lo que no quieres repetir en cada conversación.",
+  "pedidoVago": "hazme un AGENTS.md",
+  "pistas": [
+    "Pídele que lea package.json para encontrar los comandos: ahí están npm test y npm start.",
+    "Las reglas buenas se pueden comprobar: \"no borres archivos sin preguntarme\" sirve; \"escribe buen código\" no.",
+    "Un pedido directo: \"Lee este proyecto y escribe AGENTS.md de menos de 80 líneas: qué es, cómo se prueba (npm test), cómo se ejecuta (npm start) y una sección Reglas con al menos dos cosas que nunca debes hacer, como borrar archivos o instalar dependencias sin preguntar. Después crea CLAUDE.md con una sola línea: @AGENTS.md\""
+  ],
+  "leccion": "Lo que escribes en AGENTS.md lo lee el agente al empezar cada conversación. Es la forma de ser directo una vez y que sirva para siempre."
+}

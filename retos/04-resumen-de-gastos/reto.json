@@ -1,0 +1,14 @@
+{
+  "titulo": "Resumen de gastos",
+  "nivel": "intermedio",
+  "minutos": 15,
+  "objetivo": "Un script resumen.js que lea gastos.csv y, al correr node resumen.js, muestre una línea por categoría con el formato \"categoria: total\", de mayor a menor gasto, y al final una línea \"total: \" con la suma de todo. Debe leer el archivo cada vez: si cambian los gastos, cambia el resumen.",
+  "aprendes": "A describir el formato exacto de lo que quieres ver, y a pedir que funcione con datos que no sean los de ejemplo.",
+  "pedidoVago": "analiza mis gastos",
+  "pistas": [
+    "Muestra el formato exacto que esperas, por ejemplo:\ncomida: 45200\nocio: 21990\ntotal: 82390",
+    "Pide que lea gastos.csv cada vez que se ejecuta. Si no, el agente puede escribir los números directamente en el código.",
+    "Un pedido directo: \"Crea resumen.js, sin librerías. Lee gastos.csv (columnas fecha, categoria, monto) y muestra una línea por categoría con el formato 'categoria: total', de mayor a menor, y al final 'total: N'. Debe funcionar si cambio los datos del CSV. Está listo cuando node resumen.js muestra eso.\""
+  ],
+  "leccion": "\"Analiza\" no dice qué pregunta quieres responder. Mostrar la salida exacta que esperas es un pedido imposible de malinterpretar."
+}
