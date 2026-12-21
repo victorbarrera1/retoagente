@@ -1,0 +1,8 @@
+{
+  "name": "agenda",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/",
+    "start": "node src/servidor.js"
+  }
+}
