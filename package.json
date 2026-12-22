@@ -1,6 +1,6 @@
 {
   "name": "retoagente",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Retos guiados con corrección automática para aprender a pedirle cosas a Claude Code, Codex u OpenCode. En español.",
   "type": "module",
   "bin": {
@@ -12,7 +12,7 @@
     "retos"
   ],
   "scripts": {
-    "test": "node --test test/cli.test.js test/funciones.test.js test/progreso.test.js test/retos.test.js",
+    "test": "node --test test/cli.test.js test/funciones.test.js test/progreso.test.js test/retos.test.js test/salida.test.js",
     "demo": "python3 scripts/demo_gif.py"
   },
   "engines": {

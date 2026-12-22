@@ -4,6 +4,12 @@ Todos los cambios importantes de este proyecto se anotan aquí. El formato sigue
 
 ## [Sin publicar]
 
+## [0.1.1] - 2026-12-22
+
+### Corregido
+
+- Al cortar la salida (por ejemplo con `| head`) ya no aparece un error EPIPE.
+
 ## [0.1.0] - 2026-12-21
 
 ### Agregado
@@ -12,5 +18,6 @@ Todos los cambios importantes de este proyecto se anotan aquí. El formato sigue
 - Correctores que explican cómo pedir mejor cada cosa que falta y detectan trampas como cambiar las pruebas o escribir los resultados a mano.
 - Comandos `empezar`, `verificar`, `pista` y lista con el avance guardado en `~/.retoagente.json`.
 
-[Sin publicar]: https://github.com/victorbarrera1/retoagente/compare/v0.1.0...HEAD
+[Sin publicar]: https://github.com/victorbarrera1/retoagente/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/victorbarrera1/retoagente/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/victorbarrera1/retoagente/releases/tag/v0.1.0
